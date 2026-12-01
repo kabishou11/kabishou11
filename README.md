@@ -58,10 +58,11 @@ Based in Suzhou. Day job at ECARX.
 
 ### Selected upstream PRs
 
-~56 merged upstream PRs (as of 2026-11-27). A sample:
+~57 merged upstream PRs (as of 2026-12-01). A sample:
 
 | Project | PR | What |
 |---------|-----|------|
+| [Pillow](https://github.com/python-pillow/Pillow) | [#10676](https://github.com/python-pillow/Pillow/pull/10676) | Preserve canvas transparency when decoding WebP |
 | [dify](https://github.com/langgenius/dify) | [#41871](https://github.com/langgenius/dify/pull/41871) | Persist Chatflow Agent V2 memory by conversation_id |
 | [ag2](https://github.com/ag2ai/ag2) | [#3441](https://github.com/ag2ai/ag2/pull/3441) | Reject cross-provider files in Chat Completions messages |
 | [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) | [#254](https://github.com/RUC-NLPIR/FlashRAG/pull/254) | Resolve BART and T5 refiner models in get_refiner |
