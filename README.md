@@ -58,7 +58,7 @@ Based in Suzhou. Day job at ECARX.
 
 ### Selected upstream PRs
 
-~57 merged upstream PRs (as of 2026-12-01). A sample:
+~58 merged upstream PRs (as of 2026-12-02). A sample:
 
 | Project | PR | What |
 |---------|-----|------|
