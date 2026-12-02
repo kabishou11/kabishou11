@@ -62,6 +62,7 @@ Based in Suzhou. Day job at ECARX.
 
 | Project | PR | What |
 |---------|-----|------|
+| [Haystack](https://github.com/deepset-ai/haystack) | [#14013](https://github.com/deepset-ai/haystack/pull/14013) | Count mixed-type metadata values as distinct |
 | [Pillow](https://github.com/python-pillow/Pillow) | [#10676](https://github.com/python-pillow/Pillow/pull/10676) | Preserve canvas transparency when decoding WebP |
 | [dify](https://github.com/langgenius/dify) | [#41871](https://github.com/langgenius/dify/pull/41871) | Persist Chatflow Agent V2 memory by conversation_id |
 | [ag2](https://github.com/ag2ai/ag2) | [#3441](https://github.com/ag2ai/ag2/pull/3441) | Reject cross-provider files in Chat Completions messages |
