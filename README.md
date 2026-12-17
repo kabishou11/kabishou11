@@ -58,7 +58,7 @@ Based in Suzhou. Day job at ECARX.
 
 ### Selected upstream PRs
 
-~58 merged upstream PRs (as of 2026-12-02). A sample:
+65 merged upstream PRs (as of 2026-12-17). A sample:
 
 | Project | PR | What |
 |---------|-----|------|
@@ -80,6 +80,9 @@ Based in Suzhou. Day job at ECARX.
 | [qdrant-client](https://github.com/qdrant/qdrant-client) | [#1599](https://github.com/qdrant/qdrant-client/pull/1599) | Ignore extra fields on formula geo points in local mode |
 | [ms-swift](https://github.com/modelscope/ms-swift) | [#10048](https://github.com/modelscope/ms-swift/pull/10048) | Preserve 2D predictions in predict_with_generate DDP eval |
 | [qingjian](https://github.com/qingjian-team/qingjian) | [#348](https://github.com/qingjian-team/qingjian/pull/348) | Skip unreadable swash fonts; fix blank CJK candidates on macOS 27 |
+| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | [#1874](https://github.com/1CatAI/1Cat-vLLM/pull/1874) | Return 400 JSON when an API request body fails to parse |
+| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | [#1892](https://github.com/1CatAI/1Cat-vLLM/pull/1892) | Reject or report --kv-codec and --hicache-gb that a model family ignores |
+| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | [#1901](https://github.com/1CatAI/1Cat-vLLM/pull/1901) | Expose speculative decode counters for external monitors |
 
 [All merged upstream PRs](https://github.com/search?q=author%3Akabishou11+is%3Apr+is%3Amerged+-user%3Akabishou11+-org%3Asuperaidc&type=issues)
 
