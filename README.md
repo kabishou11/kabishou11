@@ -50,6 +50,8 @@ Based in Suzhou. Day job at ECARX.
 
 | Repo | What it is |
 |------|------------|
+| [guildhouse](https://github.com/kabishou11/guildhouse) | Governed, self-hosted runtime for long-lived AI agent teams — bounded delegation in fresh contexts, hard budgets, human approvals, hash-chained receipts |
+| [xhsctl](https://github.com/kabishou11/xhsctl) | AI-native control plane for Xiaohongshu operations — one Rust binary that is both a CLI and an MCP server (stdio / HTTP) with 45 read-only tools |
 | [deepinfer-hopper](https://github.com/kabishou11/deepinfer-hopper) | Inference adapted for NVIDIA H200 / Hopper (SM90) — real throughput, not a generic CUDA port |
 | [os-hybrid-kit](https://github.com/kabishou11/os-hybrid-kit) | Portable OpenSearch hybrid search (BM25 + kNN, RRF / weighted fusion) |
 | [zvec-grep](https://github.com/kabishou11/zvec-grep) | Local-first workspace search — text, BM25, and vectors in one CLI (fork of zvec-ai/zvec-grep) |
@@ -58,7 +60,7 @@ Based in Suzhou. Day job at ECARX.
 
 ### Selected upstream PRs
 
-65 merged upstream PRs (as of 2026-12-17). A sample:
+67 merged upstream PRs (as of 2026-12-24). A sample:
 
 | Project | PR | What |
 |---------|-----|------|
@@ -80,9 +82,12 @@ Based in Suzhou. Day job at ECARX.
 | [qdrant-client](https://github.com/qdrant/qdrant-client) | [#1599](https://github.com/qdrant/qdrant-client/pull/1599) | Ignore extra fields on formula geo points in local mode |
 | [ms-swift](https://github.com/modelscope/ms-swift) | [#10048](https://github.com/modelscope/ms-swift/pull/10048) | Preserve 2D predictions in predict_with_generate DDP eval |
 | [qingjian](https://github.com/qingjian-team/qingjian) | [#348](https://github.com/qingjian-team/qingjian/pull/348) | Skip unreadable swash fonts; fix blank CJK candidates on macOS 27 |
-| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | [#1874](https://github.com/1CatAI/1Cat-vLLM/pull/1874) | Return 400 JSON when an API request body fails to parse |
-| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | [#1892](https://github.com/1CatAI/1Cat-vLLM/pull/1892) | Reject or report --kv-codec and --hicache-gb that a model family ignores |
-| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | [#1901](https://github.com/1CatAI/1Cat-vLLM/pull/1901) | Expose speculative decode counters for external monitors |
+| [1CatRT](https://github.com/1CatAI/1CatRT) | [#1874](https://github.com/1CatAI/1CatRT/pull/1874) | Return 400 JSON when an API request body fails to parse |
+| [1CatRT](https://github.com/1CatAI/1CatRT) | [#1892](https://github.com/1CatAI/1CatRT/pull/1892) | Reject or report --kv-codec and --hicache-gb that a model family ignores |
+| [1CatRT](https://github.com/1CatAI/1CatRT) | [#1901](https://github.com/1CatAI/1CatRT/pull/1901) | Expose speculative decode counters for external monitors |
+| [INFTY](https://github.com/THUDM/INFTY) | [#16](https://github.com/THUDM/INFTY/pull/16) | Fix ZeroFlow sparse RNG to follow parameter device |
+| [INFTY](https://github.com/THUDM/INFTY) | [#17](https://github.com/THUDM/INFTY/pull/17) | Relax Hessian dataloader batch unpacking for common formats |
+| [INFTY](https://github.com/THUDM/INFTY) | [#19](https://github.com/THUDM/INFTY/pull/19) | Fix LookSAM gv state key mismatch and float alpha handling |
 
 [All merged upstream PRs](https://github.com/search?q=author%3Akabishou11+is%3Apr+is%3Amerged+-user%3Akabishou11+-org%3Asuperaidc&type=issues)
 
