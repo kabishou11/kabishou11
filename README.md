@@ -64,6 +64,7 @@ Based in Suzhou. Day job at ECARX.
 
 | Project | PR | What |
 |---------|-----|------|
+| [vLLM](https://github.com/vllm-project/vllm) | [#77459](https://github.com/vllm-project/vllm/pull/77459) | Validate prompt token IDs in BaseRenderer._process_tokens |
 | [Haystack](https://github.com/deepset-ai/haystack) | [#14013](https://github.com/deepset-ai/haystack/pull/14013) | Count mixed-type metadata values as distinct |
 | [Pillow](https://github.com/python-pillow/Pillow) | [#10676](https://github.com/python-pillow/Pillow/pull/10676) | Preserve canvas transparency when decoding WebP |
 | [dify](https://github.com/langgenius/dify) | [#41871](https://github.com/langgenius/dify/pull/41871) | Persist Chatflow Agent V2 memory by conversation_id |
