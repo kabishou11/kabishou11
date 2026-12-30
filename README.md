@@ -26,6 +26,8 @@ Open-source contributions · inference &amp; retrieval systems
 ·
 [www.kabishou.com](https://www.kabishou.com)
 ·
+[Vamo](https://app.vamotalent.ai/u/kabishou11)
+·
 [X @Zlxhappy0_0](https://x.com/Zlxhappy0_0)
 ·
 [Xiaohongshu / 小红书](https://xhslink.cn/o/1bGkastHIJd)
